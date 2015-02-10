@@ -14,3 +14,5 @@ Welcome to the Machine-Learning-Applications wiki! Here you will find some use c
 10. Data Transformation
 11. Spark for Parallel Processing in ML
 12. Hadoop tricks 
+
+*Please note: The code in this page is for learning purposes only.  I will list publications within the code that inspired examples given.  If you wish to use this code for commercial purposes please contact me directly for information on copy right and how to give attribute to myself and other authors.
