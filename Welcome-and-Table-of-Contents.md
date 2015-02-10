@@ -1,6 +1,6 @@
-##Welcome to the Machine-Learning-Applications wiki!
+##Welcome to the Statistics and Machine-Learning-Applications wiki!
 
-Here you will find some use cases for common Data Science Machine Learning Applications. These cases are divided into sections.  I made great care not to rely on just one programming language _as it is the technique, not the scripting language_ that is important.  The examples I have mostly rely upon R, Python and Java, but the intent is to include some Scala-based algorithms which can be easily run on Spark Clusters.  This site will be filled with more code as time progresses, so feel free to check back every so often.  Enjoy!
+Here you will find some use cases for common Data Science Statistics and Machine Learning Applications. These cases are divided into sections.  I made great care not to rely on just one programming language _as it is the technique, not the scripting language_ that is important.  The examples I have mostly rely upon R, Python and Java, but the intent is to include some Scala-based algorithms which can be easily run on Spark Clusters.  This site will be filled with more code as time progresses, so feel free to check back every so often.  Enjoy!
 
 ###Table of Contents
 
@@ -10,12 +10,12 @@ Here you will find some use cases for common Data Science Machine Learning Appli
 4. Collaborative Filtering (Recommender Engines)
 5. Probabilities
 6. Linear Regressions
-7. Iterative Functions
-8. Visualization
-9. Data Evaluation
-10. Data Transformation
-11. Spark for Parallel Processing in ML
-12. Hadoop tricks 
+7. Non-linear Regressions
+8. Iterative Functions
+9. Visualization
+10. Data Evaluation
+11. Data Transformation
+12. Spark for Parallel Processing in ML
 
 
 
