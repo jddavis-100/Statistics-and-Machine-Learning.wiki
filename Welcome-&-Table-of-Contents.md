@@ -17,5 +17,3 @@ Welcome to the Machine-Learning-Applications wiki! Here you will find some use c
 
 
 
-____________________________________________________________________________________________________________________
-Please note: The code in this page is for learning purposes only.  I will list publications, if any, within the code that inspired examples given.  If you wish to use this code for publication or commercial purposes please contact me directly for information on copy right.  I invoke no copyright privileges when code is used purely for learning purposes.
