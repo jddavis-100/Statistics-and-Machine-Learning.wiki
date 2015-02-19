@@ -1,0 +1,12 @@
+R is a popular programming language for statistical computing.  The power of R lies in its flexibility to act both as an object-oriented programming language and as a functional programming language.  The lexcial scoping rules in R give it a superior advantage when compared to languages which use dynamic scoping rules (e.g. Java).  However R does have its drawback when working with very large data sets as much of the data must be loaded into memory.  In future posts, I'll go into ways to get around this problem and utilize R for "big data" or what I like to think of as very large, high-dimensional, high volume data sets.
+
+***
+
+
+The first project in this set is a statistical analysis of z-scores for children in orphanages in a foreign country.  I will not provide a data set for you, but you can try using data from the World Health Organization to run this code on your own.  You'll find some comments in the code that explain my basic reasoning for using the particular statistical test I provided.
+
+The link to project one is here: 
+
+For this wiki-page we currently have the following projects:
+
+1. Helping Orphans in a Foreign Country by Analyzing their Z-scores for Height, Weight and BMI
