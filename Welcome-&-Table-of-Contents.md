@@ -10,7 +10,10 @@ The examples I have provided in this wiki mostly rely upon R, Python and Java, b
 2. Clustering Algorithms
 3. Classification Algorithms
 4. Collaborative Filtering (Recommender Engines)
-5. Probabilities
+5. Probabilities - 
+
+* Statistics and Probabilities using R
+
 6. Linear Regressions
 7. Non-linear Regressions
 8. Iterative Functions
