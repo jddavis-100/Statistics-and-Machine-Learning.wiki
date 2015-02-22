@@ -23,7 +23,7 @@ The examples I have provided in this wiki mostly rely upon R, Python and Java, b
 9. Visualization
 10. Data Evaluation
 11. Data Transformation
-12. Spark for Parallel Processing in ML
+12. Spark for Parallel Processing & ML
 
 
 
