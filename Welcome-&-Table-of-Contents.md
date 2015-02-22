@@ -22,7 +22,7 @@ The examples I have provided in this wiki mostly rely upon R, Python and Java, b
 8. Iterative Functions
 9. Visualization
 
-   a. Visual analysis using R
+   a. [Visual Analysis Using R](https://github.com/jddavis-100/Statistics-and-Machine-Learning/wiki/Visual-Analysis-Using-R)
 
    b. Visual Analysis using JavaScript and D3.js
 
