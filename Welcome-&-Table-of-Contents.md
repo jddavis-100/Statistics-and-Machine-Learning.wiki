@@ -17,7 +17,6 @@ The examples I have provided in this wiki mostly rely upon R, Python and Java, b
     b. Statistics & Probabilities using Clojure
 
     c. Statistics & Probabilities using Python Libraries
-
 6. Linear Regressions
 7. Non-linear Regressions
 8. Iterative Functions
