@@ -21,6 +21,11 @@ The examples I have provided in this wiki mostly rely upon R, Python and Java, b
 7. Non-linear Regressions
 8. Iterative Functions
 9. Visualization
+
+   a. Visual analysis using R
+   b. Visual Analysis using JavaScript and D3.js
+   c. Visual analysis using Python libraries (Bokeh, Seaborn, etc)
+
 10. Data Evaluation
 11. Data Transformation
 12. Spark for Parallel Processing & ML
