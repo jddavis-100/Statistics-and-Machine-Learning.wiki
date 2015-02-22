@@ -23,7 +23,9 @@ The examples I have provided in this wiki mostly rely upon R, Python and Java, b
 9. Visualization
 
    a. Visual analysis using R
+
    b. Visual Analysis using JavaScript and D3.js
+
    c. Visual analysis using Python libraries (Bokeh, Seaborn, etc)
 
 10. Data Evaluation
