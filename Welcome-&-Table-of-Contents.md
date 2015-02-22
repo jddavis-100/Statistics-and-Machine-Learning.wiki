@@ -10,9 +10,13 @@ The examples I have provided in this wiki mostly rely upon R, Python and Java, b
 2. Clustering Algorithms
 3. Classification Algorithms
 4. Collaborative Filtering (Recommender Engines)
-5. Probabilities - 
+5. Probabilities
+
     a. [Statistics & Probabilities using R](https://github.com/jddavis-100/Statistics-and-Machine-Learning/wiki/Statistics-and-Probability-using-R)
+
     b. Statistics & Probabilities using Clojure
+
+    c. Statistics & Probabilities using Python Libraries
 
 6. Linear Regressions
 7. Non-linear Regressions
