@@ -14,7 +14,7 @@ The examples I have provided in this wiki mostly rely upon R, Python and Java, b
 
     a. [Statistics & Probabilities using R](https://github.com/jddavis-100/Statistics-and-Machine-Learning/wiki/Statistics-and-Probability-using-R)
 
-    b. Statistics & Probabilities using Clojure and Java (e.g. Clojure & Weka and Java libraries)
+    b. Statistics & Probabilities using Clojure, Weka and Java libraries
 
     c. Statistics & Probabilities using Python Libraries
 6. Linear Regressions
