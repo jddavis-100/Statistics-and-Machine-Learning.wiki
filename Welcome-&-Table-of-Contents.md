@@ -34,7 +34,7 @@ This site will be filled with more code as time progresses, so feel free to chec
 11. Data Transformation
 12. Neural Networks, Natural Language Processing 
 13. Spark for Parallel Processing & ML
-14. MapReduce and Hadoop Scripts
+14. [MapReduce and Hadoop Streaming Scripts](https://github.com/jddavis-100/Statistics-and-Machine-Learning/wiki/MapReduce-and-Hadoop-Streaming)
 
 
 _______________________________________________________________________
