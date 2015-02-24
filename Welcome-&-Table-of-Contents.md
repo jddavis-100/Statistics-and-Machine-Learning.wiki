@@ -32,7 +32,9 @@ This site will be filled with more code as time progresses, so feel free to chec
 
 10. Data Evaluation
 11. Data Transformation
-12. Spark for Parallel Processing & ML
+12. Neural Networks, Natural Language Processing 
+13. Spark for Parallel Processing & ML
+14. MapReduce and Hadoop Scripts
 
 
 _______________________________________________________________________
