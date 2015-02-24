@@ -2,3 +2,4 @@ This wiki is under development, but will focus on MapReduce and Hadoop Streaming
 
 The first example of MapReduce is written in python as a simple word count.  
 
+1. [MapReduce Word Counting in Python](https://github.com/jddavis-100/Statistics-and-Machine-Learning/blob/gh-pages/MapReduce_Word_Count)
