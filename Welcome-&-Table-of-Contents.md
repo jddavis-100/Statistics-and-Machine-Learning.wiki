@@ -21,7 +21,7 @@ This site will be filled with more code as time progresses, so feel free to chec
     c. Statistics & Probabilities using Python Libraries
 6. Linear Regressions
 7. Non-linear Regressions
-8. Iterative Functions
+8. Inference
 9. Visualization
 
    a. [Visual Analysis Using R](https://github.com/jddavis-100/Statistics-and-Machine-Learning/wiki/Visual-Analysis-Using-R)
@@ -32,7 +32,7 @@ This site will be filled with more code as time progresses, so feel free to chec
 
 10. Data Evaluation
 11. Data Transformation
-12. Neural Networks, Natural Language Processing 
+12. Neural Networks, Natural Language Processing, Iterative Functions 
 13. Spark for Parallel Processing & ML
 14. [MapReduce and Hadoop Streaming Scripts](https://github.com/jddavis-100/Statistics-and-Machine-Learning/wiki/MapReduce-and-Hadoop-Streaming)
 15. High performance paradigms (coming soon).
