@@ -1,0 +1,1 @@
+Welcome to our Kaggle Competition wiki page for Data Science Bowl 2015.
