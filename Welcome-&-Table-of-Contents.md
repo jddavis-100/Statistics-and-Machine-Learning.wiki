@@ -41,3 +41,5 @@ This site will be filled with more code as time progresses, so feel free to chec
 _______________________________________________________________________
 
 [Volunteer work with the awesome PyLadies](https://github.com/jddavis-100/Statistics-and-Machine-Learning/wiki/Introduce-a-Girl-to-Engineering-Day-at-UT-Austin,-PyLadies-Group)
+
+[Kaggle Contests](https://github.com/jddavis-100/Statistics-and-Machine-Learning/wiki/Kaggle-Contests)
