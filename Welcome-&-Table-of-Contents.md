@@ -30,6 +30,8 @@ This site will be filled with more code as time progresses, so feel free to chec
 
    c. Visual analysis using Python libraries (Bokeh, Seaborn, etc)
 
+   d. Computer Vision (Visual analysis of Images, e.g. OpenCV, python libraries)
+
 10. Data Evaluation
 11. Data Transformation
 12. Neural Networks, Natural Language Processing, Iterative Functions 
