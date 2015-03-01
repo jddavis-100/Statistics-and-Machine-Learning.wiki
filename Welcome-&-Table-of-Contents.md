@@ -4,7 +4,7 @@ Here you will find some use cases for common Data Science Statistics and Machine
 
 The examples I have provided in this wiki mostly will rely upon R, Python, Clojure and Java, but the intent is to also include some Scala-based algorithms which can be easily run on Spark Clusters.  All of this being said, I have a soft spot for Python, a very user-friendly, high level programming language with a great community of contributors.
 
-This site will be filled with more code as time progresses, so feel free to check back every so often.  Enjoy!
+This site will be filled with more code as time progresses, so feel free to check back every so often. When possible I will use publicly available data from on-line repositories.  You can then download the data and try out these programs for yourself. Enjoy!
 
 ###Table of Contents
 
