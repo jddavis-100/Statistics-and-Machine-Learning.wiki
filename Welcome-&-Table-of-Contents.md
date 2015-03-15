@@ -15,7 +15,7 @@ This site will be filled with more code as time progresses, so feel free to chec
 5. Probabilities
 
     a. [Statistics & Probabilities using R](https://github.com/jddavis-100/Statistics-and-Machine-Learning/wiki/Statistics-and-Probability-using-R)
-
+   
     b. Statistics & Probabilities using Clojure, Weka and Java libraries
 
     c. Statistics & Probabilities using Python Libraries
@@ -25,6 +25,10 @@ This site will be filled with more code as time progresses, so feel free to chec
 9. Visualization
 
    a. [Visual Analysis Using R](https://github.com/jddavis-100/Statistics-and-Machine-Learning/wiki/Visual-Analysis-Using-R)
+
+
+      (i)  [Visual Analysis of FitBit Data & Imputation of Missing Data using Randomization](http://rpubs.com/JDavis/65217)
+
 
    b. Visual Analysis using JavaScript and D3.js
 
