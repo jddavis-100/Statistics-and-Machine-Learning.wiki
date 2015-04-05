@@ -35,7 +35,7 @@ This site will be filled with more code as time progresses, so feel free to chec
 
    c. Visual analysis using Python libraries (Bokeh, Seaborn, etc)
 
-      (i) [Visual Analysis of Polio Incidence using Python Libraries](https://github.com/jddavis-100/Statistics-and-Machine-Learning/blob/gh-pages/PolioDiseaseRateAnalysis.py)
+      (i) [Visual Analysis of Polio Incidence using Python Libraries](https://github.com/jddavis-100/Statistics-and-Machine-Learning/wiki/Visual-analysis-of-Polio-Incidence-in-US-from-1920-through-2013)
 
    d. Computer Vision (Visual analysis of Images, e.g. OpenCV, python libraries)
 
