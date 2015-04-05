@@ -8,8 +8,7 @@ The benefit of python here is that it can handle larger data sets because python
 Languages like java & clojure are similar in some senses except that they use
 the java virtual machine (JVM) to compile scripted code.  It is also easier to 
 make python perform in a concurrent/high performance manner using concurrency 
-and multi-threading as compared to some scripting languages.  However doing so in R is also possible, 
-with some effort.
+and multi-threading as compared to some scripting languages.  
 
 Python is set up for object-oriented programming and thus
 you will write more lines of code in general versus a functional approach
