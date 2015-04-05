@@ -1,4 +1,4 @@
-This script will teach you a bit about data analysis in python
+This tutorial will teach you a bit about data analysis in python
 using libraries like pandas, statsmodels (regression analysis) and 
 seaborn (visualization).
 
