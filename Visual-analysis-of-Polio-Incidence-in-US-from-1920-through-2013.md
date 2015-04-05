@@ -3,9 +3,7 @@ using libraries like pandas, statsmodels (regression analysis) and
 seaborn (visualization).
 
 Many of these functions can be performed in R.  The benefit of python
-is that it can handle larger data sets in some situations than R 
-because python does not have to use 'in memory' data analysis approach.  
-Both languages are scripting languages meaning that they do not compile
+is that it can handle larger data sets in some situations because python does not have to use 'in memory' data analysis approach.  Both languages are scripting languages meaning that they do not compile
 "machine code" thus they use C behind the scenes to compile.  
 
 Languages like java & clojure are similar in some senses except that they use
