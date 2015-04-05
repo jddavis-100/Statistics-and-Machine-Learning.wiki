@@ -1,5 +1,3 @@
-### Visual analysis of Polio Incidence in US from 1920-2013
-
 This script will teach you a bit about data analysis in python
 using libraries like pandas, scikit-learn (regression analysis) and 
 seaborn (visualization).
