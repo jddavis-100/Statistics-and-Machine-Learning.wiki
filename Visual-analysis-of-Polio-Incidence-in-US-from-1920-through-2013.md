@@ -1,5 +1,5 @@
 This script will teach you a bit about data analysis in python
-using libraries like pandas, scikit-learn (regression analysis) and 
+using libraries like pandas, statsmodels (regression analysis) and 
 seaborn (visualization).
 
 Many of these functions can be performed in R.  The benefit of python
