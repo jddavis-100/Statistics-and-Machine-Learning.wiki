@@ -19,10 +19,7 @@ This site will be filled with more code as time progresses, so feel free to chec
     b. Statistics & Probabilities using Clojure, Weka and Java libraries
 
     c. Statistics & Probabilities using Python Libraries
-       [Visual Analysis of Polio Incidence using Python Libraries](https://github.com/jddavis-100/Statistics-and-Machine-Learning/blob/gh-pages/PolioDiseaseRateAnalysis.py)
-
- 
-
+       
 6. Linear Regressions
 7. Non-linear Regressions
 8. Inference
@@ -37,6 +34,8 @@ This site will be filled with more code as time progresses, so feel free to chec
    b. Visual Analysis using JavaScript and D3.js
 
    c. Visual analysis using Python libraries (Bokeh, Seaborn, etc)
+
+      (i) [Visual Analysis of Polio Incidence using Python Libraries](https://github.com/jddavis-100/Statistics-and-Machine-Learning/blob/gh-pages/PolioDiseaseRateAnalysis.py)
 
    d. Computer Vision (Visual analysis of Images, e.g. OpenCV, python libraries)
 
