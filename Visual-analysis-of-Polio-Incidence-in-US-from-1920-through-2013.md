@@ -10,8 +10,8 @@ you will write more lines of code in general versus a functional approach
 such as R, Scala or Clojure.  At the same time this might be easier for
 a novice programmer used to OO programming.  You can use a functional style 
 of programming with python's lambda tools, but again, python is generally 
-useful for OO programming.  To develop data as a software product, python's 
-approach is very helpful.  It is a viable scripting language for software development.
+useful for OO programming.  To develop data as a software product, python's object-oriented
+approach is very helpful.  It is a viable scripting language for software development and used very frequently.  
 
 In future I'll post some more sophisticated examples of python analysis.
 
