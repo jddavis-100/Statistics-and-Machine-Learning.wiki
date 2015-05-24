@@ -14,7 +14,7 @@ This site will be filled with more code as time progresses, so feel free to chec
 
    a. [Sentiment Analysis Using Regression & Bayesian Probability (python)](https://github.com/jddavis-100/Statistics-and-Machine-Learning/blob/gh-pages/SentimentAnalysis)
 
-
+   b. [Choosing Classification Tree or Random Forest for Prediction of Exercise Performance](http://rpubs.com/JDavis/82742)
 4. Collaborative Filtering (Recommender Engines)
 5. Probabilities
 
