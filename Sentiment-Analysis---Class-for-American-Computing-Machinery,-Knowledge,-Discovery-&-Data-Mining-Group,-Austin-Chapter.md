@@ -1,0 +1,1 @@
+Please find in this section a powerpoint presentation, slides and Jupyter notebook.  More information to follow after tonight's lecture.
