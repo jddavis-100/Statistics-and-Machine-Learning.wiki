@@ -12,7 +12,7 @@ This site will be filled with more code as time progresses, so feel free to chec
 2. Clustering Algorithms
 3. Classification Algorithms:
 
-   a. [Sentiment Analysis Using Regression & Bayesian Probability (python)](https://github.com/jddavis-100/Statistics-and-Machine-Learning/blob/gh-pages/SentimentAnalysis)
+   a. [Sentiment Analysis Using Bag-O-Words (python)](https://github.com/jddavis-100/Statistics-and-Machine-Learning/wiki/Sentiment-Analysis--Class-for-ACM,-SIGKDD,-Austin-Chapter)
 
    b. [Choosing Classification Tree or Random Forest for Prediction of Exercise Performance](http://rpubs.com/JDavis/82742)
 4. Collaborative Filtering (Recommender Engines)
