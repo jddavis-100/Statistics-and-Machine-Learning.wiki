@@ -103,13 +103,7 @@ The 're' library has tools to modify regular expressions, much like those found 
     showing info http://www.nltk.org/nltk_data/
 
 
-
-
-
     True
-
-
-
 
     from nltk.corpus import stopwords
 
@@ -150,7 +144,6 @@ After this process, we have some semi-structured dataset to analyze.  The functi
     looking quo vadis local video store found version looked interesting wow amazing much ken russell kind film quirky stylized artistic course different nero presented much evil incarnate wacky unfulfilled emperor would rather circus career probably wondered earth put position leading empire wasn much fun fun longed klause maria bandaur tremendous time role played worth yes nero persecuted christians vengeance one many one point one henchmen murmurs one ever understand simply protecting got right
 
 
-
     num_reviews = train["review"].size
     clean_train_reviews = []
     for i in xrange( 0, num_reviews ):
@@ -165,8 +158,6 @@ Our next steps include taking our new semi-structured dataset and representing i
 
     Creating the bag of words...
     
-
-
 
     vectorizer = CountVectorizer(analyzer="word", tokenizer = None, preprocessor = None, stop_words = None, max_features = 5000)
 
