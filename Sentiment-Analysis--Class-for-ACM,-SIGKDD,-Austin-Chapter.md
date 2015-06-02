@@ -47,15 +47,9 @@ After we demonstrate the technique following slightly modified open-source code 
     train = pd.read_csv("/Users/Work/Documents/SharableCode/Public.Data.Sets/KaggleWord2Vec/labeledTrainData.tsv", header=0, delimiter="\t", quoting=3)
     train.shape
 
-
     train.columns.values
 
-
-
-
     array(['id', 'sentiment', 'review'], dtype=object)
-
-
 
 We can see that the training set we were provided has the movie id, a sentiment score and the actual review. Our test data has exactly the same format, but no sentiment score.  Now we will see what the review paragraph looks like.  We will be processing two musci lyrics in a similar way using our built and tuned algorithm.
 
@@ -63,7 +57,6 @@ We can see that the training set we were provided has the movie id, a sentiment 
     print train["review"][25]
 
     "Looking for Quo Vadis at my local video store, I found this 1985 version that looked interesting. Wow! It was amazing! Very much a Ken Russell kind of film -quirky, stylized, very artistic, and of course \"different.\" Nero was presented not so much as evil incarnate, but as a wacky, unfulfilled emperor who would rather have had a circus career. He probably wondered why on earth he was put in the position of \"leading\" an empire -it wasn't much fun, and fun is what he longed for. Klause Maria Bandaur had a tremendous time with this role and played it for all it was worth. Yes, Nero persecuted the Christians with a vengeance; one of many who did so. At one point one of his henchmen murmurs: \"No one will ever understand we were simply protecting ourselves.\" He got that right."
-
 
 Much of the time data we downloaded from the scrape from the web isn't clean, i.e. it has tags we don't need.  So we take a few moments to clean up the html tags in this data.  Our song data is simple text csv files so no need to clean them. So the Beautiful Soup library will be used to clean and do some data preprocessing.  
 
@@ -152,13 +145,11 @@ After this process, we have some semi-structured dataset to analyze.  The functi
 Our next steps include taking our new semi-structured dataset and representing it as numbers, which can be fed into our machine learning algorithms.  Converting the words to numbers allows us to categorize them as features.  To do this we will use an approach called Bag of Words.  Bag of words learns the vocabulary from the documents and then uses a counting mechanism to determine the numerical vector representing that sentence or phrase. The feature extraction tools are from scikit-learn.  We are using a high dimensional approach because our features are words, and are relatively non-complex vectors.  If features are more complex, then its a good idea to reduce the dimensionality of the data.  Please see my Practical Machine Learning with Exercise Data for an example of using practical approaches to reducing data dimensionality.
 
 
-
     print "Creating the bag of words...\n"
     from sklearn.feature_extraction.text import CountVectorizer
 
     Creating the bag of words...
     
-
     vectorizer = CountVectorizer(analyzer="word", tokenizer = None, preprocessor = None, stop_words = None, max_features = 5000)
 
 
@@ -198,7 +189,6 @@ We now have a bag-of-words training data set with 5000 features and 25,000 rows.
 
     Training the random forest algorithm...
 
-
 ####Part II: Determining whether a song is Positive or Negative Overall
 
 Now we'll try out the model we just created as a way to categorize on the lyrics to the song "Happy" from Pharell Williams and "Ain't That Peculiar" from Marvin Gaye.  Both songs have upbeat tempos so we are comparing words, not tempo or scale. Although we did not use music lyrics to train the algorithm, it may still do fine at categorizing our lyrics.  Data sets of music lyrics to exist and see the reference section for suggestions.
@@ -215,7 +205,6 @@ Okay, now that we just went over some details, let's import some data.  We are g
     import nltk.data
     from nltk.tokenize import RegexpTokenizer
     from nltk.corpus import stopwords
-
 
     #Open source code kindly provided by Angela 
     # Read the test data
@@ -261,7 +250,6 @@ Okay, now that we just went over some details, let's import some data.  We are g
     0  "1_01"          1
     1  "1_02"          0
 
-
 The results are in!  It looks like our first song, id 1_01, Marvin Gaye's "Ain't That Peculiar" scores as negative overall.  No surprise, "Happy", id 1_01 scores as positive.  You can try this out on a million song music collection called the musicXMatch (see listing below) but keep in mind you'll need to do some data reformatting.  So next time you want mood music, then about trying for some upbeat lyrics. :)
 
 ####References on Clinical Uses of Sentiment Analysis:
@@ -297,6 +285,3 @@ Please note that we are using Python 2.7.  I have not had any difficulties using
 To obtain the datasets for this please join Kaggle.com and take the 'Bag of Words Meets Bag of Popcorn' challenge.  I have not uploaded the dataset.  Alternatively you can use a web-scraping application such as "Scrapy" to create your own training dataset, or the Rotten Tomatos API.
 
 The code used for this tutorial is modified from open-source code.  The mention of Kaggle does not mean that Kaggle has reviewed or endorsed this analysis or tutorial.
-
-
-    
