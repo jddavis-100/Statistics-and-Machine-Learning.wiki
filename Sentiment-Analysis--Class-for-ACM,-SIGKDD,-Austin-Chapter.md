@@ -246,7 +246,7 @@ Okay, now that we just went over some details, let's import some data.  We are g
     0  "1_01"          1
     1  "1_02"          0
 
-The results are in!  It looks like our first song, id 1_01, Marvin Gaye's "Ain't That Peculiar" scores as negative overall.  No surprise, "Happy", id 1_01 scores as positive.  You can try this out on a million song music collection called the musicXMatch (see listing below) but keep in mind you'll need to do some data reformatting.  So next time you want mood music, then about trying for some upbeat lyrics. :)
+The results are in!  It looks like our first song, id 1_01, Marvin Gaye's "Ain't That Peculiar" scores as negative overall.  No surprise, "Happy", id 1_02 scores as positive.  You can try this out on a million song music collection called the musicXMatch (see listing below) but keep in mind you'll need to do some data reformatting.  So next time you want mood music, then about trying for some upbeat lyrics. :)
 
 ####References on Clinical Uses of Sentiment Analysis:
 
