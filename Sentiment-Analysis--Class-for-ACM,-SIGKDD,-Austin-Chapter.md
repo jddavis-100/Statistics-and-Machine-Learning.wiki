@@ -106,7 +106,7 @@ The 're' library has tools to modify regular expressions, much like those found 
     [u'looking', u'quo', u'vadis', u'local', u'video', u'store', u'found', u'version', u'looked', u'interesting', u'wow', u'amazing', u'much', u'ken', u'russell', u'kind', u'film', u'quirky', u'stylized', u'artistic', u'course', u'different', u'nero', u'presented', u'much', u'evil', u'incarnate', u'wacky', u'unfulfilled', u'emperor', u'would', u'rather', u'circus', u'career', u'probably', u'wondered', u'earth', u'put', u'position', u'leading', u'empire', u'wasn', u'much', u'fun', u'fun', u'longed', u'klause', u'maria', u'bandaur', u'tremendous', u'time', u'role', u'played', u'worth', u'yes', u'nero', u'persecuted', u'christians', u'vengeance', u'one', u'many', u'one', u'point', u'one', u'henchmen', u'murmurs', u'one', u'ever', u'understand', u'simply', u'protecting', u'got', u'right']
 
 
-####Preprocessing with raw_review function: adding some structure to unstructured text data
+####Preprocessing with review_to_words function: adding some structure to unstructured text data
 
 The objectives of this step include:
   1. Remove HTML tags and unnecessary regular expressions
