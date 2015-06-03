@@ -31,7 +31,7 @@ Many sentiment analysis computations are built upon classification algorithms. T
 
 ####Part 1: Demonstrating Sentiment Analysis Using Movie Reviews and Part 1 of 3 of the Word2Vec Tutorial from Kaggle Competition
 
-For the first part of the demonstration we will follow along from Kaggle.com competition 'Bag of Words Meets Bag of Popcorn' as well as using their data for our training set.  Here's were to get the data and original code.
+For the first part of the demonstration we will follow along from Kaggle.com competition 'Bag of Words Meets Bag of Popcorn' as well as using their data for our training set.  Here's where to get the data and original code.
 
 Wendy's repo: https://github.com/wendykan
 
@@ -51,20 +51,18 @@ After we demonstrate the technique following slightly modified open-source code 
 
     array(['id', 'sentiment', 'review'], dtype=object)
 
-We can see that the training set we were provided has the movie id, a sentiment score and the actual review. Our test data has exactly the same format, but no sentiment score.  Now we will see what the review paragraph looks like.  We will be processing two musci lyrics in a similar way using our built and tuned algorithm.
+We can see that the training set we were provided has the movie id, a sentiment score and the actual review. Our test data has exactly the same format, but no sentiment score.  Now we will see what the review paragraph looks like.  We will be processing two sets of music lyrics in a similar way using our built and tuned algorithm.
 
 
     print train["review"][25]
 
     "Looking for Quo Vadis at my local video store, I found this 1985 version that looked interesting. Wow! It was amazing! Very much a Ken Russell kind of film -quirky, stylized, very artistic, and of course \"different.\" Nero was presented not so much as evil incarnate, but as a wacky, unfulfilled emperor who would rather have had a circus career. He probably wondered why on earth he was put in the position of \"leading\" an empire -it wasn't much fun, and fun is what he longed for. Klause Maria Bandaur had a tremendous time with this role and played it for all it was worth. Yes, Nero persecuted the Christians with a vengeance; one of many who did so. At one point one of his henchmen murmurs: \"No one will ever understand we were simply protecting ourselves.\" He got that right."
 
-Much of the time data we downloaded from the scrape from the web isn't clean, i.e. it has tags we don't need.  So we take a few moments to clean up the html tags in this data.  Our song data is simple text csv files so no need to clean them. So the Beautiful Soup library will be used to clean and do some data preprocessing.  
+Much of the time data we downloaded from the scrape from the web isn't clean, i.e. it has tags we don't need.  So we take a few moments to clean up the html tags in this data.  Our song data is simple text csv files so no need to clean them. So the Beautiful Soup library will be used to clean and do some data preprocessing on the original training data which was from a web-scrape.  In other words, if you scraped your data in html format you will need to do some clean-up.  Beautiful soup works nicely for that.  Cleaning up the input will also make parsing words easier and more accurate.
 
 
     import bs4
     from bs4 import BeautifulSoup
-
-Above we import a Python based library which will help import and clean up our html code, making it easier to parse words.
 
 
     print example1.get_text()
@@ -168,9 +166,7 @@ We now have a bag-of-words training data set with 5000 features and 25,000 rows.
 
 
     vocab = vectorizer.get_feature_names()
-    #make a plot of the vocabulary words
-    #add this in later, and use Seaborn
-
+    #to make a plot of the vocabulary words you could consider using Seaborn and visualize the frequency of each word using a heat map -- a tutorial for another day!
 
     #dist = np.sum(train_data_features, axis=0)
     #for tag, count in zip(vocab, dist):
