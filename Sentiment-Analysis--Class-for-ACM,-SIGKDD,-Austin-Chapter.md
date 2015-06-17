@@ -248,7 +248,7 @@ Okay, now that we just went over some details, let's import some data.  We are g
 
 The results are in!  It looks like our first song, id 1_01, Marvin Gaye's "Ain't That Peculiar" scores as negative overall.  No surprise, "Happy", id 1_02 scores as positive.  You can try this out on a million song music collection called the musicXMatch (see listing below) but keep in mind you'll need to do some data reformatting.  So next time you want some mood music, think about trying for some upbeat lyrics. 
 
-Sentiment analysis is important in healthcare for a number of reasons.  For example patients with chronic conditions like cancer can be prone to depressions as co-morbid conditions.  A depression can interfere with patient adherence to treatment regimens.  But picking up a mild depression in an office visit or from a survey can be tricky.  Sentiment analysis is another tool physicians can use to help detect a problem like this early.  Numerous other examples exist including improving patient satisfaction with care provided.
+Sentiment analysis is important in healthcare for a number of reasons.  For example patients with chronic conditions like cancer can be prone to depressions as co-morbid conditions.  A depression can interfere with patient adherence to treatment regimens.  But picking up a mild depression in an office visit or from a survey can be tricky.  Sentiment analysis is another tool physicians can use to help detect a problem like this early.  Numerous other examples of the use of Sentiment Analysis in healthcare exist, including improving patient satisfaction with care provided.
 
 ####References on Clinical Uses of Sentiment Analysis:
 
