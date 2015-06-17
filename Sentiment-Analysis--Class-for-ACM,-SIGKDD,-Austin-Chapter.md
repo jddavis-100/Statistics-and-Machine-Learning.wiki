@@ -187,7 +187,7 @@ We now have a bag-of-words training data set with 5000 features and 25,000 rows.
 
 ####Part II: Determining whether a song is Positive or Negative Overall
 
-Now we'll try out the model we just created as a way to categorize on the lyrics to the song "Happy" from Pharell Williams and "Ain't That Peculiar" from Marvin Gaye.  Both songs have upbeat tempos so we are comparing words, not tempo or scale. Although we did not use music lyrics to train the algorithm, it may still do fine at categorizing our lyrics.  Data sets of music lyrics to exist and see the reference section for suggestions.
+Now we'll try out the model we just created as a way to categorize on the lyrics to the song "Happy" from Pharell Williams and "Ain't That Peculiar" from Marvin Gaye.  Both songs have upbeat tempos so we are comparing words, not tempo or scale. Although we did not use music lyrics to train the algorithm, it may still do fine at categorizing our lyrics.  Data sets of music lyrics do exist. See the reference section for suggestions.  You can also create your own using a web-scraper like 'scrapy' and data clean-up.
 
 
     aintThatPeculiar = pd.read_csv("/Users/Work/Documents/Public.Data.Sets/musicLyrics/aintThatPeculiar.csv", header=0, delimiter="\t")
@@ -246,7 +246,9 @@ Okay, now that we just went over some details, let's import some data.  We are g
     0  "1_01"          1
     1  "1_02"          0
 
-The results are in!  It looks like our first song, id 1_01, Marvin Gaye's "Ain't That Peculiar" scores as negative overall.  No surprise, "Happy", id 1_02 scores as positive.  You can try this out on a million song music collection called the musicXMatch (see listing below) but keep in mind you'll need to do some data reformatting.  So next time you want some mood music, think about trying for some upbeat lyrics. :)
+The results are in!  It looks like our first song, id 1_01, Marvin Gaye's "Ain't That Peculiar" scores as negative overall.  No surprise, "Happy", id 1_02 scores as positive.  You can try this out on a million song music collection called the musicXMatch (see listing below) but keep in mind you'll need to do some data reformatting.  So next time you want some mood music, think about trying for some upbeat lyrics. 
+
+Sentiment analysis is important in healthcare for a number of reasons.  For example patients with chronic conditions like cancer can be prone to depressions as co-morbid conditions.  A depression can interfere with patient adherence to treatment regimens.  But picking up a mild depression in an office visit or from a survey can be tricky.  Sentiment analysis is another tool physicians can use to help detect a problem like this early.  Numerous other examples exist including improving patient satisfaction with care provided.
 
 ####References on Clinical Uses of Sentiment Analysis:
 
