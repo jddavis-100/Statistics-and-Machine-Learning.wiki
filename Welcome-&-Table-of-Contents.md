@@ -25,7 +25,7 @@ This site will be filled with more code as time progresses, so feel free to chec
     c. Statistics & Probabilities using Python Libraries
        
 6. Linear Regressions
-7. Non-linear Regressions
+7. Non-linear Regressions (e.g. logistic regressions)
 8. Inference
 9. Visualization
 
