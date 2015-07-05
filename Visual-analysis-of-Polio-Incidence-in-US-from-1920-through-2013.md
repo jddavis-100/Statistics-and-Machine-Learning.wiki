@@ -18,3 +18,5 @@ In future I'll post some more sophisticated examples of python analysis.
 Enjoy the tutorial!
 
 [Visual Analysis of Polio Rates in US using Python](https://github.com/jddavis-100/Statistics-and-Machine-Learning/blob/gh-pages/PolioDiseaseRateAnalysis.py)
+
+[iPython Notebook Polio - Visual Analysis Only](https://github.com/jddavis-100/Statistics-and-Machine-Learning/blob/FitBitAssessment/A%20Visual%20Analysis%20of%20Polio%20Vaccination%20Results.ipynb)
