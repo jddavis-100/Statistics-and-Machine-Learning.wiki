@@ -43,10 +43,10 @@ This site will be filled with more code as time progresses, so feel free to chec
 
    d. Computer Vision (Visual analysis of Images, e.g. OpenCV, python libraries)
 
-10. Data Evaluation
-11. Data Transformation
-12. Neural Networks, Natural Language Processing, Iterative Functions 
-13. [Spark for Parallel Processing & Machine Learning](https://github.com/jddavis-100/Statistics-and-Machine-Learning/wiki/Spark-for-Machine-Learning)
+10. Data Evaluation & Transformation
+11. Neural Networks, Natural Language Processing, Iterative Functions 
+12. [Spark for Parallel Processing & Machine Learning](https://github.com/jddavis-100/Statistics-and-Machine-Learning/wiki/Spark-for-Machine-Learning)
+13. Docker & Machine Images Tutorials
 14. [MapReduce and Hadoop Streaming Scripts](https://github.com/jddavis-100/Statistics-and-Machine-Learning/wiki/MapReduce-and-Hadoop-Streaming)
 15. High performance & parallel computing scripts
 
