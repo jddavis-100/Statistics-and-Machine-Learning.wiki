@@ -35,7 +35,8 @@ This site will be filled with more code as time progresses, so feel free to chec
       (i)  [Visual Analysis of FitBit Data & Imputation of Missing Data using Randomization](http://rpubs.com/JDavis/65217)
 
 
-   b. Visual Analysis using JavaScript and D3.js
+   b. Interactive Visual Analysis using Shiny and D3.js or javascript:
+      (i) [Polio Hx App](http://rpubs.com/JDavis/PolioHxApp)
 
    c. Visual analysis using Python libraries (Bokeh, Seaborn, etc)
 
