@@ -36,7 +36,8 @@ This site will be filled with more code as time progresses, so feel free to chec
 
 
    b. Interactive Visual Analysis using Shiny and D3.js or javascript:
-      (i) [Polio Hx App](http://rpubs.com/JDavis/PolioHxApp)
+
+      (i) [Polio Hx App - Explore the history of Polio from 1928-1968 in Data Form](http://rpubs.com/JDavis/PolioHxApp)
 
    c. Visual analysis using Python libraries (Bokeh, Seaborn, etc)
 
