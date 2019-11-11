@@ -1,4 +1,4 @@
-Welcome to my Statistics-and-Machine-Learning wiki!
+## Welcome to my Statistics-and-Machine-Learning wiki!
 
 Here you will find some use cases for common Data Science Statistics and Machine Learning Applications. These cases are divided into sections.  I made great care not to rely on just one programming language _as it is the technique, not the scripting language_ that is important.  If you are new to scripting, I recommend learning to create 'pseudo-code'.  This is basic commands which you will then change into the syntax of the particular scripting language you intend to use.  
 
@@ -6,7 +6,7 @@ The examples I have provided in this wiki mostly will rely upon R, Python, Cloju
 
 This site will be filled with more code as time progresses, so feel free to check back every so often. When possible I will use publicly available data from on-line repositories.  You can then download the data and try out these techniques for yourself. Enjoy!
 
-###Table of Contents
+### Table of Contents
 
 1. Optimization Algorithms
 2. Clustering Algorithms
