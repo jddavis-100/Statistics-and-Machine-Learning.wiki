@@ -1,11 +1,10 @@
-
-##A Short Tutorial on Sentiment Analysis
+### A Short Tutorial on Sentiment Analysis
 
 Welcome!  We are going to have a bit of fun now doing some sentiment analysis in python.  We may not have perfect accuracy, but I will walk you through some basic steps.  
 
 Sentiment analysis is an important Natural Language Processing and Machine Learning tool. It is currently being researched for use in some hospitals and doctors offices to help understand patient notes and interactions better. Sentiment analysis may also be a helpful tool for understanding patients who use type instead of speech to communicate. For references on the topic of sentiment analysis as they relate to health data, see the end of the tutorial.
 
-###Getting Started
+### Getting Started
 
 To get started we are going to set up our environment and import some useful modules or libraries.  We will be writing some brief custom functions, but its convenient to use these short-cuts as well. We start by importing the very basic and useful libraries for data analysis & visualization.  Later we will also be using more specialized libraries such as Natural Language Toolkit, that are designed for deep learning methods.  We are going to use some open-source code from a recent Kaggle competition found at: https://github.com/wendykan/DeepLearningMovies.  I have taken the liberty of changing a few lines here in there, but I feel Wendy & Angela deserve credit.  The commentary in this tutorial is all mine, as is our data set used to compare lyrics of two popular songs.  These are "Happy" by Pharrell Williams and "Ain't that Peculiar" by Marvin Gaye.
 
@@ -19,7 +18,7 @@ To get started we are going to set up our environment and import some useful mod
     import ggplot as ggplt
     import matplotlib as plt
 
-####The Overall Approach
+#### The Overall Approach
 
 Many sentiment analysis computations are built upon classification algorithms. There are different types of classifiers that can be used.  In simple terms two of these include (i) a binary classifier (something is a yes or no answer or a choice between two conditions), and (ii) the other is a multi-label classifier.  Multi-label classifiers, as their name suggests, allow you to classify text into more than one category.  In general I prefer multi-label classifiers, but since we are keeping it simple today, we will stick to binary classifiers.  Our classifiers will be "positive" or "negative". We are going to pair this technique with 'Bag of Words' and simple counts.  
 
@@ -29,7 +28,7 @@ Many sentiment analysis computations are built upon classification algorithms. T
 (2) Word2Vec pseudo deep learning
 (3) Recursive Neural Networks (Stanford University Natural Language Processing Library).
 
-####Part 1: Demonstrating Sentiment Analysis Using Movie Reviews and Part 1 of 3 of the Word2Vec Tutorial from Kaggle Competition
+#### Part 1: Demonstrating Sentiment Analysis Using Movie Reviews and Part 1 of 3 of the Word2Vec Tutorial from Kaggle Competition
 
 For the first part of the demonstration we will follow along from Kaggle.com competition 'Bag of Words Meets Bag of Popcorn' as well as using their data for our training set.  Here's where to get the data and original code.
 
@@ -106,7 +105,7 @@ The 're' library has tools to modify regular expressions, much like those found 
     [u'looking', u'quo', u'vadis', u'local', u'video', u'store', u'found', u'version', u'looked', u'interesting', u'wow', u'amazing', u'much', u'ken', u'russell', u'kind', u'film', u'quirky', u'stylized', u'artistic', u'course', u'different', u'nero', u'presented', u'much', u'evil', u'incarnate', u'wacky', u'unfulfilled', u'emperor', u'would', u'rather', u'circus', u'career', u'probably', u'wondered', u'earth', u'put', u'position', u'leading', u'empire', u'wasn', u'much', u'fun', u'fun', u'longed', u'klause', u'maria', u'bandaur', u'tremendous', u'time', u'role', u'played', u'worth', u'yes', u'nero', u'persecuted', u'christians', u'vengeance', u'one', u'many', u'one', u'point', u'one', u'henchmen', u'murmurs', u'one', u'ever', u'understand', u'simply', u'protecting', u'got', u'right']
 
 
-####Preprocessing with review_to_words function: adding some structure to unstructured text data
+#### Preprocessing with review_to_words function: adding some structure to unstructured text data
 
 The objectives of this step include:
   1. Remove HTML tags and unnecessary regular expressions
@@ -185,7 +184,7 @@ We now have a bag-of-words training data set with 5000 features and 25,000 rows.
 
     Training the random forest algorithm...
 
-####Part II: Determining whether a song is Positive or Negative Overall
+#### Part II: Determining whether a song is Positive or Negative Overall
 
 Now we'll try out the model we just created as a way to categorize on the lyrics to the song "Happy" from Pharell Williams and "Ain't That Peculiar" from Marvin Gaye.  Both songs have upbeat tempos so we are comparing words, not tempo or scale. Although we did not use music lyrics to train the algorithm, it may still do fine at categorizing our lyrics.  Data sets of music lyrics do exist. See the reference section for suggestions.  You can also create your own using a web-scraper like 'scrapy' and data clean-up.
 
@@ -250,7 +249,7 @@ The results are in!  It looks like our first song, id 1_01, Marvin Gaye's "Ain't
 
 Sentiment analysis is important in healthcare for a number of reasons.  For example patients with chronic conditions like cancer can be prone to depressions as co-morbid conditions.  A depression can interfere with patient adherence to treatment regimens.  But picking up a mild depression in an office visit or from a survey can be tricky.  Sentiment analysis is another tool physicians can use to help detect a problem like this early.  Numerous other examples of the use of Sentiment Analysis in healthcare exist, including improving patient satisfaction with care provided.
 
-####References on Clinical Uses of Sentiment Analysis:
+#### References on Clinical Uses of Sentiment Analysis:
 
 (1) "Retrieving Attitudes: Sentiment Analysis from Clinical Narratives", Y. Deng, M. Stoehr, and K. Denecke.  MedIR 2014.
 
@@ -258,25 +257,25 @@ Sentiment analysis is important in healthcare for a number of reasons.  For exam
 
 (3) "Sentiment Analysis in Clinical Settings: New Opportunities and Challenges", K. Denecke & Y. Deng, Artif Intell Med. 2015. (Review)
 
-####References for ML in Python:
+#### References for ML in Python:
 
 (1) Machine Learning in Python: Essential Techniques for Predictive Analysis, Author: Michael Bowles. Publisher: John Wiley & Sons, Inc. 2015
 
 (2) Building Machine Learning Systems with Python, Second Edition.  Authors: Luis Pedro Coelho & Willi Richert. Publisher: Packt Publishing, 2015.
 
-####Publication associated with the dataset: 
+#### Publication associated with the dataset: 
 
 Andrew L. Maas, Raymond E. Daly, Peter T. Pham, Dan Huang, Andrew Y. Ng, and Christopher Potts. "Learning Word Vectors for Sentiment Analysis." The 49th Annual Meeting of the Association for Computational Linguistics (ACL 2011).
 
-####Million Lyric Music Dataset - consider using for this tutorial!
+#### Million Lyric Music Dataset - consider using for this tutorial!
 
 The musiXmatch Million Song Dataset: http://labrosa.ee.columbia.edu/millionsong/musixmatch
 
-####Reference: 
+#### Reference: 
 
 T Bertin-Mahieux, D Ellis, B Whitman and P Lamere. "The Million Song Dataset", Proceedings of the 12th International Conference on Music Information Retrieval (ISMIR) 2011.
 
-####Footnote:####
+#### Footnote: ####
 
 Please note that we are using Python 2.7.  I have not had any difficulties using Python 3.4 for these types of analyses, and prefer its handing of numerical accuracy.  However to ensure everyone can enjoy doing the tutorial, we'll stick to 2.7.  With very minor changes you can run this tutorial in 3.4.
 
